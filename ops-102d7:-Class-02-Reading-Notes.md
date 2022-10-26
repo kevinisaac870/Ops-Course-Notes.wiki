@@ -1,0 +1,3 @@
+In selecting or building a computer, the purpose of the computer must first be defined, as they can be mission specific.  Parameters that require defining include hard drive type and size, RAM allotment, peripheral accessories and so on.  Understanding that *all* computers have four basic functions (input, storage, process and output) can help in making these decisions.
+
+The modularity and parts availability for even home PCs is astounding.  For the average user, a baseline model meets most requirements; it's the gamers that really push the envelope and even help drive advancements in technology. 
