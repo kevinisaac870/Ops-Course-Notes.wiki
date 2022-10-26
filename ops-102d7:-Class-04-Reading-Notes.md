@@ -1,0 +1,3 @@
+Ubuntu is a very simple and straightforward operating system.  It is open source and has two versions, the standard version and an LTS or "Long-Term Support" variant.  It imposes a very light footprint on the CPU, RAM, HD and other systems and thus a great choice for anyone looking for simplicity and versatility.
+
+Besides the aforementioned, a huge benefit is the lack of forced updates; I have lost work countless times to this.  Ubuntu is very customizable and hosts many mainstream apps like Skype, DropBox, Steam, Spotify, et cetera.
