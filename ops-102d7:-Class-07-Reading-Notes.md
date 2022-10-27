@@ -4,3 +4,6 @@ Remote Desktop Protocol sounds like a security nightmare.  I understand there ar
 
 ## Things I want to know more about
 How all this encryption "voodoo" works!
+
+https://www.ssh.com/academy/ssh/protocol
+https://www.comparitech.com/net-admin/what-is-rdp/
