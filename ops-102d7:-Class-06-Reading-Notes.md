@@ -1,0 +1,3 @@
+The provided article really sings to the old adage: "If it ain't broke, don't fix it."  Linksys really made an iconic router due to several factors, namely reliability.
+
+Until today I did not know the difference between a LAN and a WAN.  While abstract concepts so far, it makes sense and I understand their utility. I can see how businesses with multiple departments, on multiple floors, et cetera would benefit from this.  Even on a smaller scale, an elementary school or even home-based business this could prove useful.
