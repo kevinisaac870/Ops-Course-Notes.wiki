@@ -1,0 +1,3 @@
+This is very sound advice - a well-established order of operations to follow.  Many times beginning to troubleshoot an unknown problem can be daunting.  It is best to step back, get more of a "global" picture and proceed from there.  Understanding the route of the problem can be challenging.  Gathering intel from the end user experiencing the problem can be crucial.
+
+https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/
