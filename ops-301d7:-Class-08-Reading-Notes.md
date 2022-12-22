@@ -24,3 +24,7 @@ Centralize authentication for users
 -Authenticate once, trusted by the system
 -Mutual Authentication - client and server
 -Protect against on-path or reply attacks
+
+https://www.professormesser.com/network-plus/n10-008/n10-008-video/authentication-methods-n10-008/
+https://wiki.freeradius.org/guide/Concepts
+https://www.professormesser.com/network-plus/n10-008/n10-008-video/defense-in-depth-n10-008/
