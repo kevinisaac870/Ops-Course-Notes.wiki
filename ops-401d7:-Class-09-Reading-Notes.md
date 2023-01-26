@@ -4,5 +4,6 @@ With HTTPS, certificates serve to identify the web site you are connecting to, t
 
 The main weakness of public PKI is that any certificate authority can sign a certificate for any person or computer. Certificate authorities exist in many countries, some of which have rather authoritarian or even potentially hostile governments. Sometimes certificate authorities create or are coerced to create certificates for parties they have no business vouching for.
 
+One thing I need a better understanding of personally, is the difference between Symmetric and Asymmetric encryption; and its role with HTTPS and browsing.
 
 https://www.ssh.com/academy/pki
